@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "manhunt-ai",
+  "version": "${version}",
+  "name": "Manhunt AI",
+  "description": "Authentic survival Minecraft Manhunt system with coordinated, inventory-bound player-like AI Hunters, PvP combat mechanics, clutches, adaptation, and I AM THE HUNTER mode.",
+  "authors": ["Manhunt AI Contributors"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.manhuntai.ManhuntMod"
+    ],
+    "client": [
+      "com.manhuntai.client.ManhuntClientMod"
+    ]
+  },
+  "mixins": [
+    "manhunt-ai.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

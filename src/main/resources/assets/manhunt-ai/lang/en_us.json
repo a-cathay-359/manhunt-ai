@@ -1,0 +1,15 @@
+{
+  "screen.manhunt-ai.title": "Manhunt Setup",
+  "screen.manhunt-ai.start": "Start Manhunt",
+  "screen.manhunt-ai.stop": "Stop Manhunt",
+  "screen.manhunt-ai.mode": "Game Mode",
+  "screen.manhunt-ai.goal": "Speedrunner Goal",
+  "screen.manhunt-ai.difficulty": "Hunter Difficulty",
+  "screen.manhunt-ai.hunters": "Hunters",
+  "screen.manhunt-ai.equipment": "Equipment",
+  "screen.manhunt-ai.strategy": "Team Strategy",
+  "screen.manhunt-ai.advanced": "Advanced Settings",
+  "message.manhunt-ai.started": "Manhunt initialized. Hunters will activate once the Speedrunner moves.",
+  "message.manhunt-ai.activated": "The Speedrunner has moved! All Hunters are now active.",
+  "message.manhunt-ai.stopped": "Manhunt stopped. Spawned AI agents have been cleaned up."
+}

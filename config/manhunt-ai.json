@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "minecraftTarget": "1.21.11",
+  "gameMode": "CLASSIC_MANHUNT",
+  "goal": {
+    "type": "DEFEAT_ENDER_DRAGON",
+    "targetItemId": "minecraft:diamond",
+    "surviveSeconds": 900,
+    "customName": "Enter the Nether",
+    "customCriteria": "advancement:minecraft:story/enter_the_nether"
+  },
+  "hunters": {
+    "count": 3,
+    "difficulty": "HARD",
+    "teamStrategy": "BALANCED_SQUAD",
+    "equipmentPreset": "EMPTY_SURVIVAL",
+    "customLoadout": {
+      "weaponTier": "IRON",
+      "armorTier": "NONE",
+      "includeAxe": true,
+      "includeShield": true,
+      "includeBow": false,
+      "arrows": 0,
+      "includeWaterBucket": true,
+      "buildingBlocks": 16,
+      "goldenApples": 1,
+      "cookedBeef": 8,
+      "enderPearls": 0,
+      "hayBales": 0
+    }
+  },
+  "aiProfile": {
+    "reactionTicks": 5,
+    "wTapAccuracy": 0.65,
+    "critAttemptRate": 0.62,
+    "strafeFrequency": 0.68,
+    "shieldDisableSkill": 0.72,
+    "clutchSuccessRate": 0.72,
+    "bowLeadSkill": 0.68,
+    "coordinationCadenceTicks": 30,
+    "engageConfidenceBias": 1,
+    "retreatHealthThreshold": 8,
+    "adaptationRate": 0.65
+  },
+  "advanced": {
+    "strictSurvivalProgression": true,
+    "allowNetherProgression": true,
+    "sharedTeamResources": true,
+    "behavioralAdaptation": true,
+    "avoidFriendlyCollisions": true,
+    "activateOnFirstMove": true,
+    "inventoryOnlyClutches": true,
+    "noInfiniteResources": true,
+    "autoCleanupOnStop": true,
+    "spawnMinRadius": 18,
+    "spawnMaxRadius": 32,
+    "compassUpdateIntervalTicks": 20,
+    "maxActivePathNodes": 256,
+    "allowLavaAndRodTactics": true,
+    "aiSpeedrunnerSkill": "STRONG"
+  }
+}
